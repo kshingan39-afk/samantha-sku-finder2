@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Saree SKU Finder</string>
+    <string name="title_activity_main">Saree SKU Finder</string>
+    <string name="package_name">com.sareeskufinder.app</string>
+    <string name="custom_url_scheme">com.sareeskufinder.app</string>
+</resources>

@@ -1,0 +1,11 @@
+{
+	"appId": "com.sareeskufinder.app",
+	"appName": "Saree SKU Finder",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": true
+	}
+}

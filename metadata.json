@@ -1,0 +1,6 @@
+{
+  "name": "Saree SKU Finder",
+  "description": "Identify sarees from physical photos or gallery by importing catalogs and matching SKUs using image comparison.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
